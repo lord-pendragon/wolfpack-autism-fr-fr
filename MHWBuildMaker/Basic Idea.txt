@@ -1,0 +1,19 @@
+Basic Idea for now is to somehow scrape out all mhw armor names
+eventually web crawl to their respective page and get their skills
+build this up into a type of armor set + skill optimizer
+you can check which armor sets give you the skills you want
+and what exactly you'll need to make them
+further data can include charms and decorations for further skill combos
+
+maybe even add in weapons to see what stat can stack together
+
+final version can be a type of build maker
+
+can also allow filtering by armor tier (master high low)
+or hunter rank so you don't get recomendations you can't make yet
+
+
+currently just built a basic scraper for all armor
+problems:
+didn't get all armors for some reason, need to see what is missing and why
+then we go to web crawling
